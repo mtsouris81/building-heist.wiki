@@ -7,7 +7,7 @@ This project is a standalone product. It's not meant to be an API or framework. 
 A general breakdown of the sections will be:
 
 * **"Procedural Rooms and Floors"** - Dynamically creating the 3D content for maximum replayability
-* **"App-Style UI that works for mobile devices" **- Menus, Screen transitions and more to create a decent mobile app.
+* **"App UI that works for mobile devices" **- Menus, Screen transitions and more to create a decent mobile app.
 * **"Consuming Web Services"** - Helper classes to provide an easy unified pattern for getting data from web services
 * **"Building a game server 101"** - Using SignalR, MongoDB, Redis, SQL Server to make a system ready for horizontal scaling.
 
