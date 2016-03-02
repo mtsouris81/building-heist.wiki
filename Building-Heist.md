@@ -5,7 +5,7 @@ _This project is a standalone product. It's not meant to be an API or framework.
 # Game Server Overview
  
 Persistence Design
- - Relational data for relational data and credential storage
+ - Relational database for relational data and credential storage
  - Object Store for large objects (game states)
  - Shared Cache for active data 
  
