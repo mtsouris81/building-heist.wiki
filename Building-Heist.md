@@ -2,9 +2,6 @@ _The plan is to write about the core elements of the application. I want develop
 
 _This project is a standalone product. It's not meant to be an API or framework. Instead, it's a working example of a "simple" multi-player game for Unity3D with a functional game server. This is for developers interested in seeing the source of a working real time multi-player game. Lots of problems are solved and I plan to write about the fun (sticky) ones. Some problems are not solved or could be solved better, and I will write about those too._
 
-Download the latest stable release of the Game (windows) : https://s3.amazonaws.com/GiveUpGamesPublic/heist/building-heist-win.zip
-This release of the game points to my hosted server that runs the game. You are free to play around on it. You can create an account. No email required. 
-
 # Game Server Overview
  
 Persistence Design
@@ -67,3 +64,8 @@ I created the **Weenus UI** framework to support ScreenManagement, Back Navigati
 ![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist01.png)
 ![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist03.png)
 ![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist04.png)
+
+
+### Download the latest stable release of the Game (windows)
+https://s3.amazonaws.com/GiveUpGamesPublic/heist/building-heist-win.zip
+_This is the game ONLY. Not the server. This release of the game points to my hosted server that runs the game. You are free to play around on it. You can create an account. No email required._
