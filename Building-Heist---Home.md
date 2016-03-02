@@ -6,7 +6,7 @@ _This project is a standalone product. It's not meant to be an API or framework.
  
 Persistence Design
  - Relational data for relational data and credential storage
- - Non-Relational data for large objects (game states)
+ - Object Store for large objects (game states)
  - Shared Cache for active data 
  
 Core Library
@@ -23,6 +23,7 @@ Web Server
  - Uses MVC Controllers and SignalR Hubs to expose functionality of the Core server interfaces
  - "Wires Up" which actual providers are used for the Service implementations
  - Manages authentication ( super basic, just for sample )
+ - Synchronizes Active Cache data back to object store.
 
 
 # Game Overview
