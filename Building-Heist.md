@@ -57,3 +57,10 @@ The **BuildingManager** class in the game project builds and arranges rooms dyna
 ## Custom App UI Framework
 
 I created the **Weenus UI** framework to support ScreenManagement, Back Navigation, Page Transitions and Databinding. I plan to break this out into it's own repo soon, but it's not ready for that yet. Building Heist makes use of this framework for Log In Form, Create User Form, Games List (databound from web service), App Menu and overlays. The Weenus UI framework also supports StyleSheets to centralize color decisions across the app. 
+
+
+
+![title screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist02.png)
+![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist01.png)
+![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist03.png)
+![game screen](https://s3.amazonaws.com/GiveUpGamesPublic/heist/heist04.png)
